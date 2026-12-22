@@ -40,7 +40,7 @@
     "type": "git",
     "url": "git+https://github.com/mezzario/color-math.git"
   },
-  "homepage": "https://colormath.dpdns.org/",
+  "homepage": "https://color-math.github.io/",
   "keywords": [
     "color",
     "colors",
